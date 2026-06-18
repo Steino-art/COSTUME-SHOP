@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Costume Shop - Koti boutik</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;700&family=Raleway:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="index.css">
+</head>
+<body>
+
+  <!-- NAVIGATION -->
+  <nav>
+    <div class="logo">COSTUME SHOP</div>
+    <ul>
+      <li><a href="#collection">Collection</a></li>
+      <li><a href="#about">À Propos</a></li>
+      <li><a href="#contact">Contact</a></li>
+      <li><a href="#" onclick="openCart(); return false;">🛒 Panier (<span id="count">0</span>)</a></li>
+    </ul>
+  </nav>
+
+  <!-- HERO SECTION -->
+  <section class="hero">
+    <video class="hero-video" autoplay muted loop playsinline>
+      <source src="images/COUSTUME 2.mp4" type="video/mp4">
+      Votre navigateur ne supporte pas la vidéo de fond.
+    </video>
+    <div class="hero-overlay"></div>
+    <div class="hero-content">
+      <h1>Koti boutik</h1>
+      <p>Découvrez notre collection exclusive de costumes premium, inspirée par l'élégance et le style moderne.</p>
+    </div>
+  </section>
+
+  <!-- INTRO IMAGE SECTION -->
+  <section class="intro-image">
+    <div class="intro-text">
+      <h2>Notre vision en image</h2>
+      <p>Un style fort, une coupe soignée et une finition de qualité. Cette image représente l'esprit de nos costumes et l'idée du projet.</p>
+    </div>
+    <img src="https://via.placeholder.com/1200x600?text=Image+de+nos+produits" alt="Idée des produits">
+  </section>
+
+  <!-- COLLECTION SECTION -->
+  <section class="collection" id="collection"> 
+    <h2>NOTRE COLLECTION</h2>
+    <div class="grid">
+      <div class="card">
+        <a href="images/COSTUME%20CLASSIQUE.jpeg" target="_blank" rel="noopener">
+          <img src="images/COSTUME%20CLASSIQUE.jpeg" alt="Costume Classique">
+        </a>
+        <h3>Costume Classique</h3>
+        <p class="price">$150</p>
+        <button class="btn" onclick="addToCart('Costume Classique', 150)">Ajouter au Panier</button>
+      </div>
+
+      <div class="card">
+        <a href="images/COSTUME%20PREMIUM.jpg" target="_blank" rel="noopener">
+          <img src="images/COSTUME%20PREMIUM.jpg" alt="Costume Premium">
+        </a>
+        <h3>Costume Premium</h3>
+        <p class="price">$250</p>
+        <button class="btn" onclick="addToCart('Costume Premium', 250)">Ajouter au Panier</button>
+      </div>
+
+      <div class="card">
+        <a href="images/COSTUME%20DE%20LUXE.jpg" target="_blank" rel="noopener">
+          <img src="images/COSTUME%20DE%20LUXE.jpg" alt="Costume Luxe">
+        </a>
+        <h3>Costume Luxe</h3>
+        <p class="price">$350</p>
+        <button class="btn" onclick="addToCart('Costume Luxe', 350)">Ajouter au Panier</button>
+      </div>
+
+      <div class="card">
+        <a href="images/COSTUME%20MARIAGE%20(2).jpg" target="_blank" rel="noopener">
+          <img src="images/COSTUME%20MARIAGE%20(2).jpg" alt="Costume Mariage">
+        </a>sssss
+        <h3>Costume Mariage</h3>
+        <p class="price">$400</p>
+        <button class="btn" onclick="addToCart('Costume Mariage', 400)">Ajouter au Panier</button>
+      </div>
+
+      <div class="card">
+        <a href="images/COSTUME%20ELEGANCE.webp" target="_blank" rel="noopener">
+          <img src="images/COSTUME%20ELEGANCE.webp" alt="Costume Élégance">
+        </a>
+        <h3>Costume Élégance</h3>
+        <p class="price">$280</p>
+        <button class="btn" onclick="addToCart('Costume Élégance', 280)">Ajouter au Panier</button>
+      </div>
+
+      <div class="card">
+        <a href="images/COSTUME%20URBAIN.webp" target="_blank" rel="noopener">
+          <img src="images/COSTUME%20URBAIN.webp" alt="Costume Urbain">
+        </a>
+        <h3>Costume Urbain</h3>
+        <p class="price">$200</p>
+        <button class="btn" onclick="addToCart('Costume Urbain', 200)">Ajouter au Panier</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- BANNER SECTION -->
+  <section class="banner">
+    <div class="banner-text">
+      <h2>Qualité Garantie</h2>
+      <p>Tous nos costumes sont confectionnés avec des matériaux de haute qualité et un savoir-faire traditionnel.</p>
+    </div>
+    <img src="https://via.placeholder.com/400x300?text=Tailoring" alt="Confection">
+  </section>
+
+  <!-- ABOUT SECTION -->
+  <section class="about" id="about">
+    <div class="content">
+      <h2>À propos de notre projet</h2>
+      <p>Chez Koti Boutik, nous créons des costumes élégants et modernes pour toutes les occasions. Notre projet met en valeur la qualité des tissus, la coupe soignée et l'inspiration traditionnelle avec une touche contemporaine.</p>
+      <p>Nous voulons offrir à chaque client un costume qui reflète sa personnalité, qu'il s'agisse d'un événement professionnel, d'un mariage ou d'une soirée spéciale. Nos modèles sont pensés pour être confortables, durables et stylés.</p>
+    </div>
+  </section>
+
+  <!-- CONTACT SECTION -->
+  <section class="contact" id="contact">
+    <div class="content">
+      <h2>Contactez-nous</h2>
+      <p>Pour plus d'informations ou pour commander, utilisez ces numéros de référence. Nous sommes disponibles sur WhatsApp et par email.</p>
+      <ul class="contact-list">
+        <li>Référence 1: +250 791903796</li>
+        <li>Référence 2: +250 787690259</li>
+        <li>Référence 3: +243 972341835</li>
+        <li>Email: contact@kotiboutik.rw</li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    <p>&copy; 2026 Costume Shop. Tous droits réservés. | Élégance et Qualité</p>
+  </footer>
+
+  <!-- CART MODAL -->
+  <div id="cartModal" style="display:none; position:fixed; top:0; left:0; width:100%; height:100%; background:rgba(0,0,0,0.8); z-index:999; justify-content:center; align-items:center;">
+    <div style="background:#1a1a1a; padding:2rem; border:1px solid #C9A96E; border-radius:8px; max-width:500px; width:90%; color:#f5f5f5;">
+      <h2>Mon Panier</h2>
+      <ul id="cartItems" style="list-style:none; margin:1rem 0;">
+      </ul>
+      <p style="font-size:1.2rem; color:#C9A96E; margin:1rem 0;"><strong>Total: $<span id="total">0</span></strong></p>
+      <div style="display:flex; gap:1rem;">
+        <button class="btn" id="whatsappBtn" style="flex:1;">WhatsApp</button>
+        <div id="paypal-button-container" style="flex:1;"></div>
+      </div>
+      <button class="btn" onclick="closeCart()" style="width:100%; margin-top:1rem;">Fermer</button>
+    </div>
+  </div>
+
+  <!-- PAYPAL SCRIPT -->
+  <script src="https://www.paypal.com/sdk/js?client-id=YOUR_CLIENT_ID"></script>
+
+  <!-- JAVASCRIPT -->
+  <script>
+    let cart = [];
+    let total = 0;
+
+    function addToCart(name, price) {
+      cart.push({ name, price });
+      total += price;
+      updateCart();
+      openCart();
+    }
+
+    function updateCart() {
+      document.getElementById('count').innerText = cart.length;
+      let list = "";
+      
+      cart.forEach(item => {
+        list += `<li>${item.name} - $${item.price}</li>`;
+      });
+      
+      document.getElementById('cartItems').innerHTML = list;
+      document.getElementById('total').innerText = total;
+
+      // WhatsApp message
+      let message = "Commande:%0A";
+      cart.forEach(i => {
+        message += `${i.name} - $${i.price}%0A`;
+      });
+      message += `Total: $${total}`;
+      document.getElementById("whatsappBtn").href = "https://wa.me/2507XXXXXXXX?text=" + message;
+    }
+
+    function openCart() {
+      document.getElementById('cartModal').style.display = 'flex';
+    }
+
+    function closeCart() {
+      document.getElementById('cartModal').style.display = 'none';
+    }
+
+    // PAYPAL Integration
+    paypal.Buttons({
+      createOrder: function(data, actions) {
+        return actions.order.create({
+          purchase_units: [{
+            amount: {
+              value: total.toString()
+            }
+          }]
+        });
+      },
+      onApprove: function(data, actions) {
+        return actions.order.capture().then(function(details) {
+          alert("Paiement réussi par " + details.payer.name.given_name);
+          cart = [];
+          total = 0;
+          updateCart();
+          closeCart();
+        });
+      }
+    }).render('#paypal-button-container');
+  </script>
+</body>
+</html>
